@@ -1,7 +1,0 @@
-<?php
-include("db.php");
-
-$id = $_POST['id'];
-mysqli_query($conn, "DELETE FROM cart WHERE id = $id");
-echo "removed";
-?>
